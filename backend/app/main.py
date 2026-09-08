@@ -13,6 +13,8 @@ from app.db.session import engine
 from sqlalchemy.exc import SQLAlchemyError
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     async with engine.connect() as conn:
